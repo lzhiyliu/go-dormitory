@@ -1,22 +1,4 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/2981f98d-51f6-47e9-b65c-5a185058a9d4
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-# go--dormitory
 # go-dormitory
+<img width="1243" height="871" alt="image" src="https://github.com/user-attachments/assets/d373a9cb-cda5-46e3-acfe-73cde251e07a" />
+<img width="1288" height="759" alt="image" src="https://github.com/user-attachments/assets/130f789f-a85b-4ea0-9e03-97e2badfd4c3" />
+<img width="1260" height="840" alt="image" src="https://github.com/user-attachments/assets/169c42b3-b561-4eb8-b32a-60ad7d81aea8" />
