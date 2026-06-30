@@ -1,0 +1,6 @@
+{
+  "name": "宿舍水电费分摊计算器",
+  "description": "用于计算公司员工宿舍每人水电费的专业分摊系统，支持月中入住/离职天数折算、单数据文件保存和导出Excel月度结算报表。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
